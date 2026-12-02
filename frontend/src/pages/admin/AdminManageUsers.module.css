@@ -1,0 +1,1049 @@
+.page {
+    display: grid;
+    min-width: 0;
+    gap: 20px;
+}
+
+.pageHeader,
+.accountsHeader,
+.sectionHeading,
+.employeeNameLine,
+.employeeMeta,
+.adminCard,
+.adminActions,
+.modalHeader,
+.modalActions {
+    display: flex;
+    align-items: center;
+}
+
+.pageHeader {
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.eyebrow {
+    margin: 0 0 2px;
+    color: #9a6b12;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.pageTitle {
+    margin: 0;
+    color: var(--brand-dark);
+    font-family: var(--heading-font);
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    letter-spacing: 0.025em;
+}
+
+.pageSubtitle {
+    margin: 5px 0 0;
+    color: #6f6b65;
+    font-size: 0.9rem;
+}
+
+.headerIcon,
+.sectionIcon,
+.summaryIcon {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+}
+
+.headerIcon {
+    width: 56px;
+    height: 56px;
+    border: 1px solid #efd49d;
+    border-radius: 16px;
+    background: #fff4d9;
+    color: #9b6910;
+    font-size: 1.35rem;
+}
+
+.feedback {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 13px;
+    border: 1px solid;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    animation: feedback-in 180ms ease-out;
+}
+
+.feedback button {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: inherit;
+    transition: background-color 140ms ease, transform 100ms ease;
+}
+
+.feedback button:hover {
+    background: rgba(0, 0, 0, 0.07);
+}
+
+.feedback button:active {
+    transform: scale(0.92);
+}
+
+.feedbackSuccess {
+    border-color: #bbd8c4;
+    background: #eef8f0;
+    color: #2f6740;
+}
+
+.feedbackError {
+    border-color: #efbbb3;
+    background: #fff1ef;
+    color: #9f3325;
+}
+
+.summaryGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.summaryCard {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 17px;
+    border: 1px solid var(--brand-border);
+    border-radius: 13px;
+    background: #fffdf9;
+}
+
+.summaryIcon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #fff0c9;
+    color: #9a6810;
+}
+
+.successIcon {
+    background: #e9f5ec;
+    color: #477a56;
+}
+
+.infoIcon {
+    background: #e8f2f6;
+    color: #36738e;
+}
+
+.summaryCard > div > strong,
+.summaryCard > div > span {
+    display: block;
+}
+
+.summaryCard > div > strong {
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+.summaryCard div > span {
+    margin-top: 4px;
+    color: #736d65;
+    font-size: 0.78rem;
+}
+
+.panelCard {
+    container-type: inline-size;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid var(--brand-border);
+    border-radius: 16px;
+    background: #fffdf9;
+    box-shadow: 0 3px 12px rgba(45, 34, 19, 0.035);
+}
+
+.sectionHeading {
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.sectionIcon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: #fff3d7;
+    color: #9a6810;
+}
+
+.sectionHeading h2,
+.sectionHeading p {
+    margin: 0;
+}
+
+.sectionHeading h2 {
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.sectionHeading p {
+    margin-top: 2px;
+    color: #817a70;
+    font-size: 0.76rem;
+}
+
+.modalForm {
+    display: grid;
+    gap: 13px;
+}
+
+.modalForm label {
+    display: grid;
+    gap: 5px;
+}
+
+.modalForm label > span {
+    color: #4c4843;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.modalForm label > span small {
+    color: #928a7f;
+    font-weight: 500;
+}
+
+.modalForm input,
+.modalForm select,
+.listFilters select,
+.searchBox {
+    width: 100%;
+    border: 1px solid #dcd4c8;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--brand-dark);
+    font: inherit;
+}
+
+.modalForm input,
+.modalForm select,
+.listFilters select {
+    min-height: 39px;
+    padding: 8px 10px;
+    font-size: 0.86rem;
+}
+
+.modalForm input:focus,
+.modalForm select:focus,
+.listFilters select:focus,
+.searchBox:focus-within {
+    border-color: #d29a2b;
+    outline: 3px solid rgba(230, 168, 46, 0.14);
+}
+
+.fieldHelp {
+    margin: 0;
+    color: #817a70;
+    font-size: 0.71rem;
+    line-height: 1.45;
+}
+
+.primaryButton,
+.secondaryButton,
+.confirmDeleteButton,
+.confirmStatusButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    border-radius: 9px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    transition:
+        color 140ms ease,
+        background-color 140ms ease,
+        border-color 140ms ease,
+        box-shadow 140ms ease,
+        transform 100ms ease;
+}
+
+.primaryButton {
+    border: 0;
+    background: var(--brand-primary);
+    color: var(--brand-dark);
+}
+
+.primaryButton:hover:not(:disabled) {
+    background: var(--brand-primary-hover);
+    box-shadow: 0 5px 14px rgba(166, 111, 10, 0.2);
+}
+
+.primaryButton:active:not(:disabled),
+.secondaryButton:active:not(:disabled),
+.confirmDeleteButton:active:not(:disabled),
+.confirmStatusButton:active:not(:disabled) {
+    transform: translateY(1px) scale(0.985);
+}
+
+.primaryButton:disabled,
+.confirmDeleteButton:disabled,
+.confirmStatusButton:disabled,
+.secondaryButton:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.accountsHeader {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.accountsHeader .sectionHeading {
+    margin-bottom: 0;
+}
+
+.listFilters {
+    display: flex;
+    min-width: 0;
+    margin-left: auto;
+    gap: 8px;
+}
+
+.addButton {
+    display: inline-flex;
+    min-height: 39px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--brand-primary);
+    color: var(--brand-dark);
+    font-size: 0.8rem;
+    font-weight: 800;
+    white-space: nowrap;
+    transition:
+        background-color 140ms ease,
+        box-shadow 140ms ease,
+        transform 100ms ease;
+}
+
+.addButton:hover {
+    background: var(--brand-primary-hover);
+    box-shadow: 0 5px 14px rgba(166, 111, 10, 0.18);
+}
+
+.addButton:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+.addButton:focus-visible {
+    outline: 3px solid rgba(66, 133, 165, 0.28);
+    outline-offset: 2px;
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    min-width: 220px;
+    gap: 8px;
+    padding: 0 10px;
+    color: #8a8175;
+}
+
+.searchBox input {
+    width: 100%;
+    min-height: 39px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 0.8rem;
+}
+
+.listFilters select {
+    width: auto;
+    white-space: nowrap;
+}
+
+.employeeList {
+    display: grid;
+    gap: 9px;
+}
+
+.employeeRow {
+    display: grid;
+    grid-template-columns: auto minmax(180px, 1fr) auto;
+    grid-template-areas:
+        "avatar identity face"
+        "avatar actions actions";
+    align-items: center;
+    gap: 9px 12px;
+    padding: 14px;
+    border: 1px solid #e7dfd3;
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.employeeRow:hover {
+    border-color: #d9c39b;
+    box-shadow: 0 5px 16px rgba(45, 34, 19, 0.05);
+}
+
+.employeeRow:focus-within {
+    border-color: #d3ad62;
+    box-shadow: 0 0 0 3px rgba(230, 168, 46, 0.12);
+}
+
+.avatar {
+    grid-area: avatar;
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 12px;
+    background: #2d2a27;
+    color: #f4ba3d;
+    font-size: 0.95rem;
+    font-weight: 900;
+}
+
+.employeeIdentity {
+    grid-area: identity;
+    min-width: 0;
+}
+
+.employeeNameLine {
+    gap: 8px;
+}
+
+.employeeNameLine h3 {
+    overflow: hidden;
+    margin: 0;
+    font-size: 0.91rem;
+    font-weight: 800;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.employeeIdentity > p,
+.adminCard p {
+    overflow: hidden;
+    margin: 3px 0 7px;
+    color: #777067;
+    font-size: 0.76rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.statusBadge,
+.youBadge,
+.faceStatus,
+.eventResult {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    font-size: 0.67rem;
+    font-weight: 800;
+    text-transform: capitalize;
+}
+
+.statusBadge {
+    padding: 3px 7px;
+}
+
+.activeStatus,
+.faceEnrolled,
+.passed {
+    background: #e6f3e9;
+    color: #337044;
+}
+
+.inactiveStatus,
+.failed {
+    background: #f2efea;
+    color: #716b63;
+}
+
+.employeeMeta {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    color: #847d73;
+    font-size: 0.69rem;
+}
+
+.employeeMeta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.faceColumn {
+    grid-area: face;
+    text-align: right;
+}
+
+.faceStatus {
+    padding: 4px 8px;
+    background: #f1efeb;
+    color: #716b63;
+}
+
+.rowActions {
+    grid-area: actions;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 9px;
+    border-top: 1px solid #eee8de;
+}
+
+.actionButton,
+.deleteButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 31px;
+    padding: 5px 9px;
+    border: 1px solid #dcd4c8;
+    border-radius: 8px;
+    background: #fff;
+    color: #514c46;
+    font-size: 0.7rem;
+    font-weight: 700;
+    transition:
+        color 130ms ease,
+        background-color 130ms ease,
+        border-color 130ms ease,
+        box-shadow 130ms ease,
+        transform 90ms ease;
+}
+
+.actionButton:hover:not(:disabled) {
+    border-color: #c8a65f;
+    background: #fff9ec;
+    color: #7d550c;
+}
+
+.actionButton:active:not(:disabled),
+.deleteButton:active:not(:disabled) {
+    transform: translateY(1px) scale(0.97);
+}
+
+.actionButton:focus-visible,
+.deleteButton:focus-visible,
+.primaryButton:focus-visible,
+.secondaryButton:focus-visible,
+.confirmDeleteButton:focus-visible,
+.confirmStatusButton:focus-visible {
+    outline: 3px solid rgba(66, 133, 165, 0.28);
+    outline-offset: 2px;
+}
+
+.actionButton:disabled,
+.deleteButton:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.actionDivider {
+    flex: 1 1 auto;
+}
+
+.deleteButton {
+    border-color: #efc2ba;
+    color: #ad392c;
+}
+
+.deleteButton:hover:not(:disabled) {
+    border-color: #d95444;
+    background: #fff0ed;
+    color: #922b20;
+    box-shadow: 0 3px 10px rgba(201, 67, 50, 0.12);
+}
+
+.emptyState {
+    display: flex;
+    min-height: 120px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    color: #928a80;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.emptyState i {
+    font-size: 1.3rem;
+}
+
+.securityPanel {
+    overflow: hidden;
+}
+
+.adminGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    gap: 10px;
+}
+
+.adminCard {
+    gap: 11px;
+    padding: 13px;
+    border: 1px solid #e7dfd3;
+    border-radius: 11px;
+}
+
+.adminCard .avatar {
+    width: 36px;
+    height: 36px;
+}
+
+.adminCard > div:nth-child(2) {
+    min-width: 0;
+}
+
+.youBadge {
+    margin-left: 6px;
+    padding: 2px 6px;
+    background: #fff1c9;
+    color: #8e620e;
+}
+
+.adminActions {
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-left: auto;
+}
+
+.activityGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.tablePagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 11px;
+    color: #817a70;
+    font-size: 0.68rem;
+}
+
+.tablePagination > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tablePagination button {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border: 1px solid #dcd4c8;
+    border-radius: 7px;
+    background: #fff;
+    color: #5d5750;
+    transition:
+        border-color 120ms ease,
+        background-color 120ms ease;
+}
+
+.tablePagination button:hover:not(:disabled) {
+    border-color: #c8a65f;
+    background: #fff9ec;
+}
+
+.tablePagination button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.activityTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.73rem;
+}
+
+.activityGrid section > .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.activityTable th {
+    padding: 8px 9px;
+    border-bottom: 1px solid #ded6ca;
+    color: #746d64;
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.activityTable td {
+    padding: 9px;
+    border-bottom: 1px solid #eee8df;
+    color: #655f57;
+    vertical-align: top;
+}
+
+.activityTable td small,
+.activityTable td strong {
+    display: block;
+}
+
+.activityTable td small {
+    margin-top: 2px;
+    color: #8c857b;
+    font-size: 0.66rem;
+}
+
+.activityTable .emptyState {
+    min-height: 130px;
+}
+
+.eventResult {
+    padding: 3px 7px;
+}
+
+.modalBackdrop {
+    position: fixed;
+    z-index: 1300;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    background: rgba(23, 21, 19, 0.68);
+    backdrop-filter: blur(3px);
+    animation: modal-backdrop-in 180ms ease-out;
+}
+
+.modalBackdropClosing {
+    animation: modal-backdrop-out 160ms ease-in forwards;
+    pointer-events: none;
+}
+
+.modalBox {
+    width: min(100%, 510px);
+    max-height: calc(100vh - 36px);
+    overflow-y: auto;
+    border: 1px solid var(--brand-border);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    animation: modal-in 170ms ease-out;
+}
+
+.modalBoxClosing {
+    animation: modal-out 160ms ease-in forwards;
+}
+
+.modalHeader {
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #e8e1d7;
+}
+
+.modalHeader h2 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 850;
+}
+
+.modalIntro {
+    margin: 15px 0;
+    color: #716b63;
+    font-size: 0.82rem;
+}
+
+.modalForm {
+    padding-top: 16px;
+}
+
+.modalIntro + .modalForm {
+    padding-top: 0;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.deleteWarning {
+    display: flex;
+    gap: 11px;
+    margin-top: 16px;
+    padding: 13px;
+    border: 1px solid #efc2ba;
+    border-radius: 10px;
+    background: #fff3f1;
+    color: #762c23;
+}
+
+.deleteWarning > span {
+    font-size: 1.05rem;
+}
+
+.deleteWarning strong {
+    font-size: 0.84rem;
+}
+
+.deleteWarning p {
+    margin: 3px 0 0;
+    color: #89554d;
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
+.confirmationWarning {
+    display: flex;
+    gap: 11px;
+    margin-top: 16px;
+    padding: 13px;
+    border: 1px solid #efd49d;
+    border-radius: 10px;
+    background: #fff8e9;
+    color: #6d4a0e;
+}
+
+.confirmationWarning > span {
+    font-size: 1.05rem;
+}
+
+.confirmationWarning strong {
+    font-size: 0.84rem;
+}
+
+.confirmationWarning p {
+    margin: 3px 0 0;
+    color: #806638;
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
+.confirmationWarning + .modalActions {
+    margin-top: 16px;
+}
+
+.modalActions {
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.secondaryButton {
+    border: 1px solid #d7cfc4;
+    background: #fff;
+    color: #514c46;
+    padding: 0 13px;
+}
+
+.secondaryButton:hover:not(:disabled) {
+    border-color: #b9aa96;
+    background: #f8f4ed;
+}
+
+.confirmDeleteButton {
+    border: 0;
+    background: #bd3f31;
+    color: #fff;
+    padding: 0 13px;
+}
+
+.confirmDeleteButton:hover:not(:disabled) {
+    background: #a83226;
+    box-shadow: 0 5px 14px rgba(168, 50, 38, 0.24);
+}
+
+.confirmStatusButton {
+    border: 0;
+    background: #9a6810;
+    color: #fff;
+    padding: 0 13px;
+}
+
+.confirmStatusButton:hover:not(:disabled) {
+    background: #80550c;
+    box-shadow: 0 5px 14px rgba(128, 85, 12, 0.2);
+}
+
+@keyframes feedback-in {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes modal-backdrop-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes modal-backdrop-out {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes modal-out {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(6px) scale(0.99);
+    }
+}
+
+@container (max-width: 620px) {
+    .accountsHeader {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .listFilters {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .searchBox {
+        min-width: 0;
+    }
+}
+
+@media (max-width: 1100px) {
+    .activityGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 780px) {
+    .summaryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .accountsHeader,
+    .listFilters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .searchBox {
+        min-width: 0;
+    }
+
+    .listFilters select {
+        width: 100%;
+    }
+
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .adminCard {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .adminActions {
+        width: 100%;
+        margin-left: 47px;
+    }
+}
+
+@media (max-width: 560px) {
+    .pageHeader {
+        align-items: flex-start;
+    }
+
+    .headerIcon {
+        display: none;
+    }
+
+    .panelCard {
+        padding: 16px;
+    }
+
+    .employeeRow {
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-areas:
+            "avatar identity"
+            "face face"
+            "actions actions";
+    }
+
+    .faceColumn {
+        text-align: left;
+    }
+
+    .actionDivider {
+        display: none;
+    }
+
+    .deleteButton {
+        margin-left: auto;
+    }
+
+    .modalActions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .feedback,
+    .modalBackdrop,
+    .modalBox,
+    .modalBackdropClosing,
+    .modalBoxClosing {
+        animation-duration: 1ms;
+    }
+
+    .actionButton,
+    .deleteButton,
+    .primaryButton,
+    .secondaryButton,
+    .confirmDeleteButton,
+    .confirmStatusButton {
+        transition: none;
+    }
+}

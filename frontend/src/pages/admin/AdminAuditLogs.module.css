@@ -1,0 +1,43 @@
+.severityBadge {
+    min-width: 76px;
+    text-align: center;
+}
+
+.auditRowCritical td:first-child {
+    border-left: 4px solid var(--brand-danger);
+}
+
+.auditRowWarning td:first-child {
+    border-left: 4px solid var(--brand-primary);
+}
+
+.auditRowInfo td:first-child {
+    border-left: 4px solid var(--brand-info);
+}
+
+.severityLegend {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.details {
+    max-width: 380px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    color: var(--bs-secondary-color);
+    font-size: 0.8rem;
+}
+
+.pagination > div {
+    display: flex;
+    gap: 7px;
+}

@@ -1,0 +1,45 @@
+.input {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 16px;
+    padding: 13px;
+    border: 1px solid var(--brand-border, #ded3bd);
+    border-radius: 12px;
+    background: #fffdf8;
+}
+
+.input > span {
+    color: #4c4843;
+    font-size: 0.82rem;
+    font-weight: 750;
+}
+
+.input small {
+    color: #7c7469;
+    font-size: 0.74rem;
+    line-height: 1.45;
+}
+
+.input input {
+    width: 100%;
+    padding: 8px;
+    border: 1px dashed #bda77c;
+    border-radius: 8px;
+    background: #fff;
+    color: #625b51;
+    font-size: 0.78rem;
+}
+
+.input strong {
+    overflow: hidden;
+    color: #477a56;
+    font-size: 0.73rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.input em {
+    color: #9f3325;
+    font-size: 0.75rem;
+    font-style: normal;
+}

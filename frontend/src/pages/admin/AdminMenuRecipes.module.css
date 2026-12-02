@@ -1,0 +1,846 @@
+.page {
+    color: var(--brand-dark);
+}
+
+.page button {
+    transition:
+        background-color 160ms ease,
+        border-color 160ms ease,
+        color 160ms ease,
+        box-shadow 160ms ease,
+        transform 100ms ease;
+}
+
+.page button:active:not(:disabled) {
+    transform: translateY(1px) scale(0.98);
+}
+
+.page button:focus-visible {
+    outline: 3px solid rgba(67, 126, 155, 0.28);
+    outline-offset: 2px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.title {
+    margin: 0;
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    letter-spacing: 0.03em;
+}
+
+.header p,
+.sectionHeading p,
+.editorHeader p {
+    margin: 3px 0 0;
+    color: #777168;
+    font-size: 0.86rem;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.stats > div {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 16px;
+    border: 1px solid var(--brand-border);
+    border-radius: 12px;
+    background: #fff;
+}
+
+.stats span {
+    color: #777168;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.stats strong {
+    margin-top: 3px;
+    font-family: var(--heading-font);
+    font-size: 1.45rem;
+}
+
+.primaryButton,
+.darkButton,
+.secondaryButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 9px 15px;
+    border: 0;
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+.primaryButton {
+    color: var(--brand-dark);
+    background: var(--brand-primary);
+}
+
+.primaryButton:hover {
+    background: var(--brand-primary-hover);
+}
+
+.darkButton {
+    color: #fff;
+    background: var(--brand-dark);
+}
+
+.darkButton:hover:not(:disabled) {
+    background: #51463d;
+    box-shadow: 0 6px 16px rgba(45, 29, 18, 0.2);
+}
+
+.secondaryButton {
+    color: var(--brand-dark);
+    border: 1px solid #d4cdc2;
+    background: #fff;
+}
+
+.secondaryButton:hover:not(:disabled) {
+    border-color: #b7aa99;
+    background: #f8f4ed;
+}
+
+.primaryButton:disabled,
+.darkButton:disabled,
+.secondaryButton:disabled,
+.availability:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.success,
+.error {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    border-radius: 9px;
+    font-size: 0.86rem;
+}
+
+.success {
+    color: #285b38;
+    background: #e4f2e8;
+    border: 1px solid #afd4b9;
+}
+
+.error {
+    color: #842e25;
+    background: #fae9e6;
+    border: 1px solid #e7bbb4;
+}
+
+.catalog,
+.editor {
+    border: 1px solid var(--brand-border);
+    border-radius: 14px;
+    background: var(--brand-card);
+    box-shadow: 0 5px 18px rgba(45, 29, 18, 0.05);
+}
+
+.sectionHeading {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.catalog h2,
+.editorHeader h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 750;
+}
+
+.stepNumber {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    color: var(--brand-dark);
+    background: var(--brand-primary);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.createForm label,
+.ingredientForm label,
+.priceForm label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    color: #4f4b45;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.createForm input,
+.createForm select,
+.ingredientForm input,
+.ingredientForm select,
+.priceInput {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #d6d0c5;
+    border-radius: 8px;
+    color: var(--brand-dark);
+    background: #fff;
+    font-size: 0.88rem;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.36fr) minmax(0, 0.64fr);
+    align-items: start;
+    gap: 18px;
+}
+
+.catalog {
+    overflow: hidden;
+}
+
+.catalogHeading {
+    padding: 18px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.catalogHeading > div:first-child {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.catalogHeading span {
+    color: #777168;
+    font-size: 0.76rem;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 0 10px;
+    border: 1px solid #d6d0c5;
+    border-radius: 8px;
+    background: #fff;
+    color: #777168;
+}
+
+.search input {
+    width: 100%;
+    min-height: 38px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+}
+
+.menuItems {
+    max-height: 720px;
+    overflow-y: auto;
+}
+
+.menuItem {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 16px;
+    border: 0;
+    border-bottom: 1px solid var(--brand-border);
+    text-align: left;
+    color: inherit;
+    background: transparent;
+}
+
+.menuItem:hover {
+    background: #fffaf0;
+}
+
+.menuItemActive {
+    background: #fff2d4;
+    box-shadow: inset 4px 0 0 var(--brand-primary);
+}
+
+.menuItemIcon,
+.recipeIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    color: var(--brand-dark);
+    background: #f0e7d6;
+}
+
+.menuItemBody {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.menuItemBody strong,
+.menuItemBody span,
+.menuItemBody small {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.menuItemBody span,
+.menuItemBody small {
+    color: #777168;
+    font-size: 0.73rem;
+}
+
+.menuItem > b {
+    font-size: 0.82rem;
+}
+
+.emptyList {
+    padding: 30px 18px;
+    color: #777168;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.editor {
+    overflow: hidden;
+}
+
+.editorHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.editorHeader h2 {
+    margin-top: 3px;
+    font-size: 1.35rem;
+}
+
+.eyebrow {
+    color: #8a6b2e;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex: 0 0 auto;
+    padding: 7px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.available {
+    color: #2d6840;
+    border: 1px solid #9bc9a7;
+    background: #e8f4eb;
+}
+
+.hidden {
+    color: #6c655d;
+    border: 1px solid #d5cfc4;
+    background: #f2efe9;
+}
+
+.editorSection {
+    padding: 22px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.sectionHeading h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.ingredientForm {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 150px auto;
+    align-items: end;
+    gap: 10px;
+    padding: 16px 0;
+}
+
+.recipeList {
+    display: grid;
+    gap: 8px;
+}
+
+.recipeRow {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 12px;
+    border: 1px solid var(--brand-border);
+    border-radius: 10px;
+    background: #fff;
+}
+
+.recipeIcon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    font-size: 0.78rem;
+}
+
+.recipeRow > div:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+}
+
+.recipeRow span {
+    color: #777168;
+    font-size: 0.76rem;
+}
+
+.recipeRow button {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 8px;
+    color: #a33a2e;
+    background: #fff0ed;
+}
+
+.emptyRecipe,
+.emptyEditor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: #777168;
+    text-align: center;
+}
+
+.emptyRecipe {
+    padding: 24px;
+    border: 1px dashed #cfc7ba;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.emptyRecipe i {
+    margin-bottom: 5px;
+    color: #aa9d89;
+    font-size: 1.4rem;
+}
+
+.emptyRecipe strong {
+    color: var(--brand-dark);
+}
+
+.emptyRecipe span {
+    font-size: 0.8rem;
+}
+
+.priceForm {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px auto;
+    align-items: end;
+    gap: 14px;
+}
+
+.priceInput {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.priceInput b {
+    color: #777168;
+}
+
+.priceInput input {
+    width: 100%;
+    min-height: 38px;
+    padding-left: 8px;
+    border: 0;
+    outline: 0;
+}
+
+.helpText {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 14px 0 0;
+    color: #777168;
+    font-size: 0.76rem;
+}
+
+.modalBackdrop {
+    position: fixed;
+    z-index: 1500;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(25, 20, 16, 0.68);
+    backdrop-filter: blur(4px);
+    animation: modalBackdropIn 180ms ease-out;
+}
+
+.modalBackdropClosing {
+    animation: modalBackdropOut 160ms ease-in forwards;
+    pointer-events: none;
+}
+
+.modalBox {
+    width: min(720px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 26px 80px rgba(0, 0, 0, 0.32);
+    animation: modalBoxIn 230ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.modalBoxClosing {
+    animation: modalBoxOut 160ms ease-in forwards;
+}
+
+.modalHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 24px 16px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.modalHeader h2 {
+    margin: 0;
+    font-family: var(--heading-font);
+    font-size: 1.55rem;
+}
+
+.modalEyebrow {
+    color: #9a6f17;
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.closeButton {
+    display: inline-grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ddd5ca;
+    border-radius: 9px;
+    color: #6f675e;
+    background: #fff;
+}
+
+.closeButton:hover {
+    color: var(--brand-dark);
+    background: #f5f0e8;
+}
+
+.createForm {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    padding: 22px 24px 24px;
+}
+
+.modalIntro,
+.categoryCreator,
+.iconPicker,
+.modalError,
+.modalActions,
+.descriptionField {
+    grid-column: 1 / -1;
+}
+
+.modalIntro {
+    margin: 0;
+    color: #777168;
+    font-size: 0.86rem;
+}
+
+.labelRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.textButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    border: 0;
+    color: #8a651b;
+    background: transparent;
+    font-size: 0.74rem;
+    font-weight: 800;
+}
+
+.textButton:hover {
+    color: var(--brand-dark);
+}
+
+.selectWithIcon {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    align-items: center;
+}
+
+.selectWithIcon > i {
+    display: grid;
+    place-items: center;
+    align-self: stretch;
+    border: 1px solid #d6d0c5;
+    border-right: 0;
+    border-radius: 8px 0 0 8px;
+    color: #8a651b;
+    background: #fff7e4;
+}
+
+.selectWithIcon select {
+    border-radius: 0 8px 8px 0;
+}
+
+.categoryCreator {
+    display: grid;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid #e5c987;
+    border-radius: 12px;
+    background: #fffaf0;
+}
+
+.categoryCreator .secondaryButton {
+    justify-self: start;
+}
+
+.iconPicker {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.iconPicker legend {
+    margin-bottom: 7px;
+    color: #4f4b45;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.iconChoices {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.iconChoices button {
+    display: flex;
+    min-height: 66px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    padding: 8px 5px;
+    border: 1px solid #dcd5ca;
+    border-radius: 9px;
+    color: #71695f;
+    background: #fff;
+}
+
+.iconChoices button:hover {
+    border-color: #d6a63f;
+    color: var(--brand-dark);
+    background: #fffaf0;
+}
+
+.iconChoices button i {
+    font-size: 1.08rem;
+}
+
+.iconChoices button span {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 0.62rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.iconChoices .iconChoiceActive {
+    border-color: #bd861c;
+    color: var(--brand-dark);
+    background: #fff1c9;
+    box-shadow: 0 0 0 2px rgba(230, 168, 46, 0.18);
+}
+
+.modalError {
+    padding: 10px 12px;
+    border: 1px solid #e7bbb4;
+    border-radius: 8px;
+    color: #842e25;
+    background: #fae9e6;
+    font-size: 0.8rem;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 2px;
+}
+
+@keyframes modalBackdropIn {
+    from { opacity: 0; }
+}
+
+@keyframes modalBackdropOut {
+    to { opacity: 0; }
+}
+
+@keyframes modalBoxIn {
+    from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.98);
+    }
+}
+
+@keyframes modalBoxOut {
+    to {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+}
+
+.emptyEditor {
+    min-height: 420px;
+    padding: 30px;
+}
+
+.emptyEditor > i {
+    margin-bottom: 8px;
+    color: var(--brand-primary);
+    font-size: 2rem;
+}
+
+.emptyEditor h2 {
+    color: var(--brand-dark);
+    font-size: 1.2rem;
+}
+
+.emptyEditor p {
+    max-width: 360px;
+    margin-bottom: 12px;
+    font-size: 0.86rem;
+}
+
+@media (max-width: 991.98px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .ingredientForm,
+    .priceForm {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .ingredientForm .primaryButton,
+    .priceForm .darkButton {
+        grid-column: 1 / -1;
+    }
+
+    .menuItems {
+        max-height: 360px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .createForm,
+    .ingredientForm,
+    .priceForm {
+        grid-template-columns: 1fr;
+    }
+
+    .iconChoices {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .modalBox {
+        max-height: calc(100vh - 20px);
+    }
+
+    .modalBackdrop {
+        padding: 10px;
+    }
+
+    .editorHeader {
+        flex-direction: column;
+    }
+
+    .modalActions {
+        flex-direction: column-reverse;
+    }
+
+    .modalActions > button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page button,
+    .modalBackdrop,
+    .modalBox {
+        animation: none;
+        transition: none;
+    }
+}

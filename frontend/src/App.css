@@ -1,0 +1,10 @@
+#root {
+    --primary-color: #202020;
+    --secondary-color: #f7f1e5;
+    --highlight-color: #e6a82e;
+    --danger-color: #c94332;
+    --success-color: #477a56;
+    --border-color: #e5dfd3;
+    --disabled-color: #9b9b9b;
+    --info-color: #4285a5;
+}

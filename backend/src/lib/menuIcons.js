@@ -1,0 +1,25 @@
+export const MENU_ICON_KEYS = [
+    "fa-burger",
+    "fa-hotdog",
+    "fa-utensils",
+    "fa-bowl-food",
+    "fa-glass-water",
+    "fa-bottle-water",
+    "fa-mug-hot",
+    "fa-cheese",
+    "fa-cookie-bite",
+    "fa-ice-cream",
+    "fa-pizza-slice",
+    "fa-drumstick-bite",
+    "fa-fish",
+    "fa-carrot",
+    "fa-leaf",
+    "fa-plate-wheat",
+    "fa-basket-shopping",
+    "fa-box",
+    "fa-gift",
+    "fa-fire",
+    "fa-star",
+];
+
+export const DEFAULT_MENU_ICON = "fa-utensils";

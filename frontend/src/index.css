@@ -1,0 +1,33 @@
+:root {
+    --brand-dark: #202020;
+    --brand-bg: #f7f1e5;
+    --brand-card: #fbf7ef;
+    --brand-primary: #e6a82e;
+    --brand-primary-hover: #d4961f;
+    --brand-danger: #c94332;
+    --brand-success: #477a56;
+    --brand-border: #e5dfd3;
+    --brand-disabled: #9b9b9b;
+    --brand-info: #4285a5;
+
+    --heading-font: "Bebas Neue", sans-serif;
+    --text-font: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: var(--brand-bg);
+    color: var(--brand-dark);
+    font-family: var(--text-font);
+}

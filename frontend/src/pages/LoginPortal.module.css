@@ -1,0 +1,672 @@
+.loginShell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: minmax(360px, 42%) 1fr;
+    background: #f5f1e8;
+    color: var(--brand-dark);
+}
+
+.brandPanel {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(28px, 4vw, 64px);
+    color: #fff8e8;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(230, 168, 46, 0.18), transparent 30%),
+        linear-gradient(145deg, #171717 0%, #24211d 54%, #121212 100%);
+}
+
+.brandPanel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.07;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, black, transparent 78%);
+}
+
+.brandGlow {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    right: -130px;
+    top: 23%;
+    border: 1px solid rgba(230, 168, 46, 0.28);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 48px rgba(230, 168, 46, 0.035),
+        0 0 0 96px rgba(230, 168, 46, 0.025);
+}
+
+.brandLockup,
+.kioskLink {
+    position: relative;
+    z-index: 1;
+    color: inherit;
+    text-decoration: none;
+}
+
+.brandLockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    align-self: flex-start;
+}
+
+.brandBadge {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    color: #171717;
+    background: var(--brand-primary);
+    box-shadow: 0 10px 28px rgba(230, 168, 46, 0.2);
+    font-size: 1.35rem;
+}
+
+.brandLockup strong,
+.mobileBrand strong {
+    display: block;
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    line-height: 1;
+}
+
+.brandLockup strong span,
+.mobileBrand strong span {
+    color: var(--brand-primary);
+}
+
+.brandLockup small {
+    display: block;
+    margin-top: 5px;
+    color: rgba(255, 248, 232, 0.6);
+    font-size: 0.67rem;
+    letter-spacing: 0.015em;
+}
+
+.brandMessage {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+    padding: 64px 0;
+}
+
+.brandEyebrow,
+.authEyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.brandEyebrow {
+    color: var(--brand-primary);
+}
+
+.brandMessage h1 {
+    margin: 22px 0 18px;
+    font-family: var(--heading-font);
+    font-size: clamp(4rem, 7vw, 6.4rem);
+    font-weight: 400;
+    letter-spacing: 0.015em;
+    line-height: 0.88;
+}
+
+.brandMessage > p {
+    max-width: 430px;
+    color: rgba(255, 248, 232, 0.68);
+    font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+    line-height: 1.7;
+}
+
+.featureList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    margin-top: 30px;
+    color: rgba(255, 248, 232, 0.78);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.featureList span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.featureList i {
+    color: var(--brand-primary);
+}
+
+.kioskLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.055);
+    backdrop-filter: blur(10px);
+    transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.kioskLink:hover {
+    color: inherit;
+    border-color: rgba(230, 168, 46, 0.5);
+    background: rgba(255, 255, 255, 0.085);
+    transform: translateY(-2px);
+}
+
+.kioskLink > span {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 0.84rem;
+    font-weight: 700;
+}
+
+.kioskLink > span > i {
+    color: var(--brand-primary);
+    font-size: 1.15rem;
+}
+
+.kioskLink small {
+    display: block;
+    margin-top: 2px;
+    color: rgba(255, 248, 232, 0.5);
+    font-size: 0.7rem;
+    font-weight: 400;
+}
+
+.authPanel {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 44px clamp(24px, 6vw, 100px);
+    background:
+        radial-gradient(circle at 100% 0%, rgba(230, 168, 46, 0.14), transparent 28%),
+        #f8f5ee;
+}
+
+.authCard {
+    width: min(100%, 510px);
+    padding: clamp(28px, 4vw, 46px);
+    border: 1px solid rgba(32, 32, 32, 0.09);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 26px 70px rgba(45, 38, 27, 0.11);
+}
+
+.authEyebrow {
+    color: #9a6510;
+}
+
+.authCard h2 {
+    margin: 10px 0 8px;
+    font-family: var(--heading-font);
+    font-size: clamp(2.25rem, 4vw, 3rem);
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1;
+}
+
+.authIntro {
+    margin: 0;
+    color: #706a60;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.roleSelector {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 28px 0 26px;
+}
+
+.roleSelector button {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 13px 12px;
+    text-align: left;
+    border: 1px solid #ded8cd;
+    border-radius: 14px;
+    color: #4c4943;
+    background: #faf8f3;
+    transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.roleSelector button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    border-color: #b99b61;
+}
+
+.roleSelector button.roleSelected {
+    border-color: #24211d;
+    color: #fff8e8;
+    background: #24211d;
+    box-shadow: 0 8px 22px rgba(32, 32, 32, 0.14);
+}
+
+.roleSelector button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.roleIcon {
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #6a4a13;
+    background: #f3e1b8;
+}
+
+.roleSelected .roleIcon {
+    color: #1e1e1e;
+    background: var(--brand-primary);
+}
+
+.roleSelector strong,
+.roleSelector small {
+    display: block;
+}
+
+.roleSelector strong {
+    font-size: 0.84rem;
+}
+
+.roleSelector small {
+    margin-top: 2px;
+    color: #8b857a;
+    font-size: 0.65rem;
+    white-space: nowrap;
+}
+
+.roleSelected small {
+    color: rgba(255, 248, 232, 0.58);
+}
+
+.roleCheck {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    color: var(--brand-primary);
+    font-size: 0.7rem;
+}
+
+.loginForm {
+    animation: formEnter 220ms ease-out;
+}
+
+.field + .field {
+    margin-top: 18px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 7px;
+    color: #36332e;
+    font-size: 0.76rem;
+    font-weight: 750;
+}
+
+.inputWrap {
+    position: relative;
+}
+
+.inputWrap > i {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #8b857a;
+    pointer-events: none;
+}
+
+.inputWrap input {
+    width: 100%;
+    height: 50px;
+    padding: 0 48px 0 44px;
+    border: 1px solid #dcd6cb;
+    border-radius: 12px;
+    outline: none;
+    color: #24211d;
+    background: #fff;
+    font-size: 0.86rem;
+    transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.inputWrap input::placeholder {
+    color: #aaa398;
+}
+
+.inputWrap input:focus {
+    border-color: #b77d14;
+    box-shadow: 0 0 0 4px rgba(230, 168, 46, 0.13);
+}
+
+.inputWrap input:disabled {
+    color: #8b857a;
+    background: #f0ede6;
+}
+
+.passwordToggle {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    transform: translateY(-50%);
+    border: 0;
+    border-radius: 9px;
+    color: #716b61;
+    background: transparent;
+}
+
+.passwordToggle:hover:not(:disabled) {
+    color: #24211d;
+    background: #f3efe7;
+}
+
+.loginButton {
+    width: 100%;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 24px;
+    border: 0;
+    border-radius: 12px;
+    color: #211b10;
+    background: var(--brand-primary);
+    box-shadow: 0 10px 24px rgba(230, 168, 46, 0.22);
+    font-size: 0.86rem;
+    font-weight: 800;
+    transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.loginButton:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: #efb63f;
+    box-shadow: 0 13px 28px rgba(230, 168, 46, 0.28);
+}
+
+.loginButton:disabled {
+    cursor: not-allowed;
+    color: #7f7970;
+    background: #dedad1;
+    box-shadow: none;
+}
+
+.feedback {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    border: 1px solid rgba(188, 52, 43, 0.2);
+    border-radius: 12px;
+    color: #7d2a24;
+    background: #fff0ed;
+    font-size: 0.76rem;
+    line-height: 1.45;
+    animation: feedbackShake 300ms ease;
+}
+
+.feedbackIcon {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #bd4438;
+}
+
+.feedback strong {
+    display: block;
+    margin-bottom: 1px;
+    color: #5e211c;
+}
+
+.feedbackLocked {
+    border-color: rgba(161, 109, 15, 0.22);
+    color: #725015;
+    background: #fff7df;
+}
+
+.feedbackLocked .feedbackIcon {
+    background: #b67b18;
+}
+
+.feedbackLocked strong {
+    color: #5d400d;
+}
+
+.lockoutTrack {
+    height: 4px;
+    margin-top: 17px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #ebe6dc;
+}
+
+.lockoutTrack span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--brand-primary);
+    transition: width 900ms linear;
+}
+
+.securityNote {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #ece7de;
+    color: #7c766c;
+    font-size: 0.72rem;
+    line-height: 1.45;
+}
+
+.securityNote > i {
+    margin-top: 2px;
+    color: #9a6510;
+}
+
+.securityNote strong {
+    display: block;
+    color: #4b4740;
+    font-size: 0.75rem;
+}
+
+.supportText {
+    margin: 20px 0 0;
+    color: #8a8378;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.mobileBrand {
+    display: none;
+}
+
+.faceCard {
+    max-width: 590px;
+}
+
+.faceIcon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    border-radius: 15px;
+    color: #3f2b09;
+    background: #f3e1b8;
+    font-size: 1.25rem;
+}
+
+.faceCard .authIntro {
+    margin-bottom: 24px;
+}
+
+.secondaryButton {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 11px;
+    border: 0;
+    color: #675f54;
+    background: transparent;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.secondaryButton:hover {
+    color: #24211d;
+}
+
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 700ms linear infinite;
+}
+
+@keyframes formEnter {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes feedbackShake {
+    0%, 100% { transform: translateX(0); }
+    30% { transform: translateX(-5px); }
+    65% { transform: translateX(4px); }
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 900px) {
+    .loginShell {
+        grid-template-columns: 1fr;
+    }
+
+    .brandPanel {
+        display: none;
+    }
+
+    .authPanel {
+        min-height: 100vh;
+        padding: 30px 20px 24px;
+    }
+
+    .mobileBrand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 30px;
+        color: var(--brand-dark);
+    }
+
+    .mobileBrand .brandBadge {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .authPanel {
+        justify-content: flex-start;
+        padding: 22px 14px;
+    }
+
+    .authCard {
+        padding: 27px 20px;
+        border-radius: 20px;
+    }
+
+    .authCard h2 {
+        font-size: 2.35rem;
+    }
+
+    .roleSelector {
+        gap: 8px;
+    }
+
+    .roleSelector button {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 7px;
+        text-align: center;
+    }
+
+    .roleSelector small {
+        display: none;
+    }
+
+    .roleIcon {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .loginForm,
+    .feedback,
+    .spinner,
+    .roleSelector button,
+    .loginButton,
+    .kioskLink {
+        animation: none;
+        transition: none;
+    }
+}

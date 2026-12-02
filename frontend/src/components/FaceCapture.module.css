@@ -1,0 +1,38 @@
+.frame {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 4 / 3;
+    margin: 0 auto 1rem;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--brand-dark, #202020);
+}
+
+.video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.guide {
+    position: absolute;
+    inset: 12% 28%;
+    border: 3px dashed rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.scanning .guide {
+    border-style: solid;
+    border-color: var(--brand-primary, #e6a82e);
+}
+
+.message {
+    min-height: 1.5rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
