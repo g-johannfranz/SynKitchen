@@ -15,7 +15,7 @@ const ROLES = {
         heading: "Start your shift",
         description: "Sign in to take orders and keep the floor moving.",
         identifierLabel: "Email or staff ID",
-        placeholder: "you@theburgerhotdog.com or staff ID",
+        placeholder: "employee@theburgerhotdog.test",
         icon: "fa-user",
     },
     admin: {
@@ -23,7 +23,7 @@ const ROLES = {
         heading: "Manage the store",
         description: "Sign in to access operations, staff, and reports.",
         identifierLabel: "Admin email or ID",
-        placeholder: "admin@theburgerhotdog.com or admin ID",
+        placeholder: "admin@theburgerhotdog.test",
         icon: "fa-user-shield",
     },
 };
@@ -433,7 +433,7 @@ export default function LoginPortal() {
                                 <input
                                     id={`${role}-password`}
                                     type={showPassword ? "text" : "password"}
-                                    placeholder="Enter your password"
+                                    placeholder="Staff!Demo2026 or Admin!Demo2026"
                                     value={activeForm.password}
                                     onChange={(event) =>
                                         updateActiveForm("password", event.target.value)
