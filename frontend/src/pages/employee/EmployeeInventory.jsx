@@ -248,7 +248,7 @@ export default function EmployeeInventory() {
             });
             return;
         }
-        if (!Number.isFinite(stockQuantity) || stockQuantity >= 100) {
+        if (stockQuantity >= 100) {
             setFeedback({
                 type: "error",
                 text: "Restocked quantity must be less than 100.",
