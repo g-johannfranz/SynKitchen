@@ -248,13 +248,7 @@ export default function EmployeeInventory() {
             });
             return;
         }
-        if (stockQuantity >= 100) {
-            setFeedback({
-                type: "error",
-                text: "Restocked quantity must be less than 100.",
-            });
-            return;
-        }
+
         if (!nonPerishable && !expirationDate) {
             setFeedback({
                 type: "error",
