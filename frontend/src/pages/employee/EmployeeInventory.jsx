@@ -248,7 +248,6 @@ export default function EmployeeInventory() {
             });
             return;
         }
-
         if (!nonPerishable && !expirationDate) {
             setFeedback({
                 type: "error",
